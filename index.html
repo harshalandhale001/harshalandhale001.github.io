@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <style>
+    body { font-family: Arial; max-width: 400px; margin: 40px auto; padding: 0 16px; text-align: center; }
+    a { display: block; padding: 12px; margin: 10px 0; background: #2563eb; color: white; text-decoration: none; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>HARSHAL</h1>
+  <p>I am learning web development. Here are my projects.</p>
+  <div id="projects"></div>
+
+  <script>
+    const username = "harshalandhale001";
+    const projects = ["todo-app", "tap-counter", "tip-calculator", "digital-clock", "quote-generator", "quiz-app"];
+
+    projects.forEach(name => {
+      const link = document.createElement("a");
+      link.textContent = name;
+      link.href = "https://" + username + ".github.io/" + name + "/";
+      document.getElementById("projects").appendChild(link);
+    });
+  </script>
+</body>
+</html>
